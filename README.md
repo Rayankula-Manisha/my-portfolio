@@ -55,6 +55,10 @@ While building it, I got practical experience with HTML, CSS, JavaScript, respon
 - Add more project demonstrations
 - Continue improving the mobile experience
 
+  ## Internship
+
+This project was developed as part of my Web Development Internship at Synent Technologies.
+
 ## 📬 Connect With Me
 
 - **GitHub: https://github.com/Rayankula-Manisha ** 
